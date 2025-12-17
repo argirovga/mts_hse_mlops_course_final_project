@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+ccxt
+kafka-python
+psycopg2-binary
+altair

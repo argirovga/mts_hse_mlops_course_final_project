@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: public
+    schema: public
+    tables:
+      - name: ohlcv_raw
+      - name: predictions
+
+models:
+  - name: ohlcv_features
+    description: "Rolling техфичи на 5m свечах из ohlcv_raw"
+    columns:
+      - name: symbol
+        tests: [not_null]
+      - name: ts
+        tests: [not_null]
+  - name: prediction_summary
+    description: "Агрегация последних предсказаний по каждому тикеру"
