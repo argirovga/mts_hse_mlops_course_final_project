@@ -8,7 +8,7 @@ ML‑сервис, который раз в 5 минут собирает 5m‑�
 - Данные: Binance OHLCV 5m, на лету обогащаем тех. индикаторами (лого‑доходности, волатильность, Bollinger, MACD и пр.).
 - Модель: per‑symbol HistGradientBoostingClassifier, обученная оффлайн, веса в `concept_modeling/data/model_weights/models_hgb_by_symbol.joblib`.
 - Метрики/сквозная задержка: сбор+инференс < ~3–4 c на 5 тикеров; через Kafka/PG можно масштабировать и мониторить.
-- Формат: web‑дашборд Streamlit + топики Kafka + витрины dbt в Postgres. Можно вынести этот текст в PDF/Notion как one‑pager.
+- Формат: web‑дашборд Streamlit + топики Kafka + витрины dbt в Postgres. Можно вынести этот текст в PDF/Notion как one‑pager, мы это сделали просто в отдельной маркдауне, но основное написано уже тут.
 
 ## Архитектура (контур)
 ```
